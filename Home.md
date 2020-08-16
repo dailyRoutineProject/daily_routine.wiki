@@ -1,1 +1,1 @@
-Welcome to the daily_routine wiki!
+스터디 진행사항 기록
